@@ -18,7 +18,7 @@ Designing scalable systems • Automating infrastructure • Solving production 
 
 <!-- SOCIAL -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/bharat-musale4/">
+  <a href="https://www.linkedin.com/in/bharat-musale24/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="30"/>
   </a>
   <a href="mailto:bharat.musale.in@gmail.com">

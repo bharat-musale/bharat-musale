@@ -1,90 +1,143 @@
-<!-- Header Section -->
-<h1 align="center"><font face="Arial">Hi 👋, I'm Bharat</font></h1>
+<!-- HEADER -->
+<h1 align="center">Hi 👋, I'm Bharat</h1>
 <h3 align="center">
-  <font face="Arial">
-    <a href="https://www.linkedin.com/in/bharat-musale4/" target="_blank" rel="noreferrer">Full Stack Developer & Cloud/DevOps Enthusiast</a> from India 🇮🇳<br>
-    Building modern apps, bridging frontend & backend, passionate about cloud-native automation.<br>
-    <b>Looking to collaborate on exciting Cloud & DevOps projects!</b>
-  </font>
+DevOps & Cloud Engineer | Full Stack Developer 🚀 <br/>
+Designing scalable cloud systems, automating infrastructure, and solving production challenges.
 </h3>
 
-<!-- GIF -->
-<img align="right" height="280" width="420" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" />
-
-<!-- Contact Section -->
-<h3 align="left"><font size="+2" face="Verdana">Connect with me:</font></h3>
-<p align="left">
-  <a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="linkedin" width="35"/></a>
-  <a href="https://github.com/yourusername" target="_blank"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="github" width="35"/></a>
-  <a href="mailto:your.email@example.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="email" width="35"/></a>
+<!-- TYPING -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=DevOps+Engineer;AWS+Cloud+Specialist;CI/CD+Automation;Kubernetes+%7C+Docker+Expert;Building+Scalable+Systems" />
 </p>
 
+<img align="right" height="260" width="400" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" />
+
+---
+
 ## 🚀 About Me
-- 3+ years building scalable apps using the **MERN Stack**
-- Advocate for **automated CI/CD** and cloud-native infrastructure
-- Currently learning **Terraform, Kubernetes**, and prepping for AWS SAA-C03
-- **Passionate** about modern DevOps, Cloud, and delivering production-grade solutions
-- “Cloud is not the future. It's the now.”
+
+- ☁️ **DevOps & Cloud Engineer with 3+ years experience**
+- 🏗️ Designed **highly available, scalable AWS infrastructure**
+- ⚙️ Expertise in **CI/CD, Infrastructure as Code, Kubernetes orchestration**
+- 📉 Reduced AWS infrastructure cost by **55%**
+- 🚀 Improved deployment speed by **60% via CI/CD automation**
+- 🔍 Strong in **monitoring, incident handling, and performance tuning**
+- 🤖 Exploring **AI-driven DevOps automation (LLM, LangGraph, AutoGen)**
+
+---
+
+## 💼 Experience
+
+### 🔧 DevOps Engineer – ARKONET GLOBAL (2023–Present)
+
+- Architected **AWS infra (EC2, S3, IAM, RDS, Auto Scaling, LB)**
+- Built **CI/CD pipelines (GitHub Actions, Jenkins)**
+- Managed **Docker + Kubernetes production deployments**
+- Implemented **monitoring (Prometheus, Grafana, ELK)**
+- Configured **Nginx reverse proxy, SSL, load balancing**
+- Automated ops using **Python & Bash**
+- Handled **production incidents (API limits, DB crashes, container failures)**
+
+---
+
+### 💻 Frontend Developer – PCUBE TECHNOLOGY (2022–2023)
+
+- Built apps using **React.js + Node.js**
+- Designed backend APIs with **MySQL**
+- Improved performance and reduced API latency
+
+---
+
+## 🧠 Projects (From CV)
+
+### 📊 Unified Stock Data Platform
+- Microservices architecture on **AWS + Docker**
+- ETL pipelines processing **2000+ entities**
+- Implemented **fault tolerance, retries, rate limiting**
+
+### 💰 Instafinn – Loan Platform
+- Deployed **MERN app on Kubernetes**
+- Implemented **CI/CD + auto-scaling**
+
+### 🧾 Taxko System
+- Secure backend deployed on AWS
+- Automated **backups + CI/CD pipelines**
+
+### 🤖 AI DevOps Assistant
+- LLM-based automation for **log analysis & anomaly detection**
+- Integrated with monitoring & CI/CD systems
+
+---
 
 ## 🧰 Tech Stack
 
-### 🖥️ Programming & Scripting
+### ☁️ Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=aws" />
+</p>
 
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg" title="JavaScript" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" title="ReactJS" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" title="NodeJS" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg" title="ExpressJS" width="40" height="40"/>
-  
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" title="TailwindCSS" width="40" height="40"/>
+### ⚙️ DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,nginx,linux,git,github" />
+</p>
+
+### 🔁 CI/CD
+<p>
+  <img src="https://skillicons.dev/icons?i=githubactions,jenkins" />
+</p>
+
+### 💻 Programming
+<p>
+  <img src="https://skillicons.dev/icons?i=python,nodejs,bash" />
 </p>
 
 ### 🗄️ Database
-
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg" title="MongoDB" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" title="MySQL" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" title="Firebase" width="40" height="40"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
-### ☁️ Cloud | DevOps
+### 📊 Monitoring
+- Prometheus | Grafana | ELK Stack
 
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" title="AWS" width="40" height="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/docker.svg" title="Docker" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" title="Linux" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" title="GitHub" width="40" height="40"/>
-  <img src="https://img.icons8.com/color/48/000000/git.png" title="Git" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" title="Terraform" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" title="Kubernetes" width="40" height="40"/>
+---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" height="165"/>
 </p>
 
-
-
-### 📦 Others
-
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" title="Postman" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" title="VS Code" width="40" height="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/intellij-idea-1.svg" title="IntelliJ IDEA" width="40" height="40"/>
-
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight"/>
 </p>
 
-<!-- Certifications Section -->
-### 🏅 Certifications
-- 🎓 PG-DMC (CDAC – Sunbeam, Pune)
-- 🎓 AWS with DevOps (Master in Cloud Architecture)
+---
 
-## 📈 GitHub Stats
+## 🎓 Education
+
+- 🎓 MCA – Bharati Vidyapeeth University  
+- 🎓 CDAC Sunbeam – AWS Cloud & DevOps
+
+---
+
+## 🌐 Connect With Me
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true" alt="Bharat's github stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact" alt="Top Langs" height="165"/>
+  <a href="https://www.linkedin.com/in/bharat-musale4/" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="35"/>
+  </a>
+  <a href="mailto:bharat.musale.in@gmail.com">
+    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="35"/>
+  </a>
 </p>
 
-### 📢 Thanks for Visiting! ✨
+---
 
+## 💬 Dev Philosophy
 
+> "Automate everything. Optimize continuously. Scale reliably."
 
-*“Cloud is not the future. It's the now.”*
+---
+
+⭐ If you find my work useful, consider giving a star!
